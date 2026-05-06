@@ -1,0 +1,21 @@
+:root {
+    --color-fondo: #090f13;
+    --color-card: #171f25;
+    --color-primario: #384252;
+    --color-texto: #bcbdac;
+}
+
+body {
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+}
+
+.card, .list-group-item {
+    background-color: var(--color-card);
+    color: var(--color-texto);
+}
+
+.completada {
+    text-decoration: line-through;
+    color: #555;
+}
