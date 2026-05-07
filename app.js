@@ -23,6 +23,8 @@ function guardarTares(tareas) {
     fs.writeFileSync(rutaJSON, JSON.stringify(tareas, null, 2));
 }
 
+app.get('/', (req, res) => res.redirect('/tareas'));
+
 app.get('/tareas', (req, res) => {
     const tareas = leerTareas();
     res.render('index', { tareas });
